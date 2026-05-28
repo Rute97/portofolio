@@ -1,0 +1,150 @@
+/* ==================== ESTILOS BASE ==================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text-main);
+    line-height: 1.6;
+    margin: 0;
+    transition: var(--transition);
+    animation: pageLoadFadeIn 0.8s ease-out;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at 80% 20%, rgba(0,212,255,0.04) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: -2;
+    animation: floatingBackground 15s ease-in-out infinite;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at 20% 80%, rgba(0,212,255,0.03) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: -2;
+    animation: floatingBackground 20s ease-in-out infinite reverse;
+}
+
+/* Animação suave para links */
+a {
+    transition: var(--transition);
+}
+
+/* Smooth scroll para toda página */
+@supports (scroll-behavior: smooth) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+/* ==================== HEADER LAYOUT ==================== */
+header {
+    display: flex;
+    justify-content: space-between; /* Distribui Logo, Nav e Actions */
+    align-items: center;
+    padding: 1rem 5%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: var(--bg);
+    backdrop-filter: blur(10px); /* Efeito de vidro opcional */
+    box-sizing: border-box;
+    transition: var(--transition);
+}
+
+.logo {
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 800;
+    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.lang-btn {
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 600;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.8rem;
+    border-radius: 12px;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    transition: var(--transition);
+    backdrop-filter: blur(8px);
+}
+
+.lang-btn:hover {
+    background: var(--accent-color);
+    color: white;
+    border-color: var(--accent-color);
+    transform: translateY(-2px);
+}
+
+.theme-toggle {
+    background: none;
+    border: none;
+    color: var(--text-main);
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 5px;
+    transition: var(--transition);
+}
+
+.theme-toggle:hover {
+    color: var(--accent-color);
+    transform: rotate(15deg);
+}
+
+/* Hamburger Menu (Mobile) */
+.hamburger {
+    display: none; /* Escondido no desktop */
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.hamburger span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background-color: var(--text-main);
+    margin: 5px 0;
+    transition: 0.4s;
+}

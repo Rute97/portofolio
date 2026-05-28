@@ -1,0 +1,32 @@
+/* ==================== MAIN STYLESHEET ==================== */
+/* This file imports all CSS modules of the application */
+
+/* Variables and themes */
+@import url('variables.css');
+
+/* Animations */
+@import url('animations.css');
+
+/* Base styles */
+@import url('base.css');
+
+/* Header and navigation */
+@import url('header.css');
+
+/* Hero/Main section */
+@import url('hero.css');
+
+/* About section */
+@import url('about.css');
+
+/* Specialties section */
+@import url('specialties.css');
+
+/* Projects section */
+@import url('projects.css');
+
+/* Contact section */
+@import url('contact.css');
+
+/* Responsiveness */
+@import url('responsive.css');
